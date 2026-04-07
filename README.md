@@ -1,24 +1,43 @@
-# README
+# Tutorial de Ruby on Rails - Aplicativo de exemplo
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Este é o aplicativo de exemplo para o
+[*Tutorial de Ruby on Rails:
+Aprenda Desenvolvimento Web com Rails*](https://www.railstutorial.org/)
+por [Michael Hartl](https://www.michaelhartl.com/).
 
-Things you may want to cover:
+## Licença
 
-* Ruby version
+Todo o código-fonte no [Tutorial de Ruby on Rails](https://www.railstutorial.org/)
+Está disponível em conjunto sob a Licença MIT e a Licença Beerware. Veja
+[LICENSE.md](LICENSE.md) para detalhes.
 
-* System dependencies
+## Começando
 
-* Configuration
+Para começar a usar o aplicativo, clone o repositório e instale as gems necessárias:
 
-* Database creation
+```
+$ gem install bundler -v 2.6.7
+$ bundle _2.6.7_ config set --local without 'production'
+$ bundle _2.6.7_ instalar
+```
 
-* Database initialization
+Em seguida, migre o banco de dados:
 
-* How to run the test suite
+```
+$ rails db:migrate
+```
 
-* Services (job queues, cache servers, search engines, etc.)
+Por fim, execute o conjunto de testes para verificar se tudo está funcionando corretamente:
 
-* Deployment instructions
+```
+$ teste rails
+```
 
-* ...
+Se o conjunto de testes for aprovado, você estará pronto para executar o aplicativo em um servidor local:
+
+```
+Servidor Rails $
+```
+
+Para obter mais informações, consulte o
+[*Tutorial de Ruby on Rails* livro](https://www.railstutorial.org/book).
